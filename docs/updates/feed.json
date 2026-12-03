@@ -6,6 +6,40 @@
   "authors": [{ "name": "Tim Klapdor", "url": "https://heartsoulmachine.com/" }],
   "items": [
     {
+      "id": "https://heartsoulmachine.com/updates/2026/11/30/114509/",
+      "url": "https://heartsoulmachine.com/updates/2026/11/30/114509/",
+      "date_published": "2026-11-30T11:45:09+10:30",
+      "content_html": "<p>Frankie turned 5 yesterday. I missed most of his birthday travelling, but here’s to more days at the beach, swimming and chase balls and seagulls.</p>\n",
+      "tags": [],
+      "_photos": [
+        { "url": "https://heartsoulmachine.com/updates/images/2026-11-30-114509-b06000.jpg", "alt": "A happy looking kelpie laying on the beach staring into the camera." },
+        { "url": "https://heartsoulmachine.com/updates/images/2026-11-30-114509-aac561.jpg", "alt": "Frankie wading through the shallow water." }
+      ]
+    },
+    {
+      "id": "https://heartsoulmachine.com/updates/2026/11/30/093512/",
+      "url": "https://heartsoulmachine.com/updates/2026/11/30/093512/",
+      "date_published": "2026-11-30T09:35:12+10:30",
+      "content_html": "<p>Fun day out in Brisbane. Catching up with friends, meeting new people and seeing some sights. Jim Henson exhibition was pretty epic.</p>\n",
+      "tags": [],
+      "_photos": [
+        { "url": "https://heartsoulmachine.com/updates/images/2026-11-30-093512-75b6ff.jpg", "alt": "Costumes from the movie Labyrinth" },
+        { "url": "https://heartsoulmachine.com/updates/images/2026-11-30-093512-f832ae.jpg", "alt": "Mnah Mnah guy" },
+        { "url": "https://heartsoulmachine.com/updates/images/2026-11-30-093512-19379e.jpg", "alt": "Big Bird and Snuffy" },
+        { "url": "https://heartsoulmachine.com/updates/images/2026-11-30-093512-43996f.jpg", "alt": "Kermit the frog with a banjo" }
+      ]
+    },
+    {
+      "id": "https://heartsoulmachine.com/updates/2026/11/28/113955/",
+      "url": "https://heartsoulmachine.com/updates/2026/11/28/113955/",
+      "date_published": "2026-11-28T11:39:55+10:30",
+      "content_html": "<p>Final touches to my presentation made for #Ascilite2026! Looking forward to sharing my work on an extended Blooms taxonomy. Looking forward to catching up with some amazing practitioners and thinkers over a few days up in Brisbane.</p>\n<p>If you're around and want to catch up, get in touch!</p>\n",
+      "tags": [],
+      "_photos": [
+        { "url": "https://heartsoulmachine.com/updates/images/2026-11-28-113955-789ca4.jpg", "alt": "Image sharing that I am presenting at the Ascilite Conference in Brisbane starting on Monday." }
+      ]
+    },
+    {
       "id": "https://heartsoulmachine.com/updates/2026/11/08/152239/",
       "url": "https://heartsoulmachine.com/updates/2026/11/08/152239/",
       "date_published": "2026-11-08T15:22:39+10:30",
