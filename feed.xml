@@ -4,12 +4,98 @@
   <subtitle>Posts from the blog of Tim Klapdor.</subtitle>
   <link href="https://heartsoulmachine.com/feed.xml" rel="self"/>
   <link href="https://heartsoulmachine.com/"/>
-  <updated>2026-11-25T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
   <id>https://heartsoulmachine.com/</id>
   <author>
     <name>Tim Klapdor</name>
     <email>tim.klapdor@gmail.com</email>
   </author>
+  <entry>
+    <title>Learning in 3D Presentation</title>
+    <link href="https://heartsoulmachine.com/blog/2026/12-01-learning-in-3d-presentation/"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <id>https://heartsoulmachine.com/blog/2026/12-01-learning-in-3d-presentation/</id>
+    <media:content 
+        xmlns:media="http://search.yahoo.com/mrss/" 
+        url="https://heartsoulmachine.com/assets/social-previews/learning-in-3d-presentation-preview.jpeg" 
+        medium="image" 
+        type="image/jpeg" />
+    <summary>A blog version of the presentation I gave at the Ascilite 2026 conference in Brisbane.</summary>
+    <content xml:lang="en" type="html">&lt;p&gt;Based on the concise paper &lt;em&gt;&lt;a href=&quot;https://doi.org/10.65106/apubs.2026.3250&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Learning in 3D: Extending Bloom’s Taxonomy across cognitive, affective and operative domains for human-centred curriculum design&lt;/a&gt;&lt;/em&gt;.&lt;/p&gt;
+&lt;h2&gt;Learning Outcomes&lt;/h2&gt;
+&lt;p&gt;I am sure that everyone in this room has some experience working with learning outcomes. Many of you have written them, and many of you have been handed a set of outcomes and asked to build a course around them. I was involved in 2.5 years of curriculum design and development during the merger, and I spent a lot of that time knee-deep in them.&lt;/p&gt;
+&lt;p&gt;I suspect a few of you have written, or at least seen, a learning outcome like this, or one very similar.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;Demonstrate an understanding of effective leadership practice.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;It&#39;s vague, a little hard to measure, and hard to tell what the course is really about or what the learner will actually be able to do. So when faced with this kind of challenge, we fall back to our default tools.&lt;/p&gt;
+&lt;p&gt;When it comes to learning outcomes, it&#39;s often Bloom&#39;s taxonomy. Globally respected and heavily utilised - we&#39;re probably all very familiar with it. I&#39;ve used it extensively. But there is a problem. The Blooms we know only describes the cognitive aspects of learning.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://heartsoulmachine.com/images/blooms-pyramid.png&quot; alt=&quot;Bloom&#39;s pyramid&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;Bloom&#39;s team planned three handbooks. But only the Cognitive one was finished on schedule and gained institutional authority. The taxonomy that most of us are familiar with is only 1/3 of what was intended. The intention was always to develop three domains: the cognitive, affective, and psychomotor. The other domains were picked up and developed later, but they were shaped differently, by different authors and with different underlying approaches.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://heartsoulmachine.com/images/3-domains.png&quot; alt=&quot;Cognitive, Affective and Operative domains&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;So what we call Bloom&#39;s Taxonomy is just a third of what was intended. I&#39;ve been using Blooms for over a decade, and I didn&#39;t know that, but it did get me thinking. If our learning outcomes are structurally narrow and only focused on the cognitive domain, then our students aren&#39;t graduating with a full set of knowledge, skills or experiences.&lt;/p&gt;
+&lt;h2&gt;What we don&#39;t write, we can&#39;t assure.&lt;/h2&gt;
+&lt;p&gt;This matters because learning outcomes aren&#39;t just paperwork. Under the Higher Education Standards Framework, they specify and assure what graduates can do.&lt;/p&gt;
+&lt;p&gt;The learning outcomes also directly impact our practice of Constructive Alignment. This alignment is a critical practice not just to assure learning, but to respect and value the time and effort of both teachers and learners. In this world, learning outcomes should shape not just curriculum design, but what we teach and how we assess. If the outcomes are cognitively focussed, and assessment follows these outcomes, then it stands to reason that the design of the whole course does too.&lt;/p&gt;
+&lt;p&gt;And the timing matters. Generative AI is getting very good at the cognitive tasks we&#39;ve spent decades writing outcomes about – to explain, summarise, and analyse. What&#39;s left – the distinctly human capability – is exactly what our outcomes struggle to describe. Judgement in the moment. Integrity under pressure. Skilled performance. There is an opportunity now, not just to respond to AI, but to evolve our practices more broadly.&lt;/p&gt;
+&lt;h2&gt;Reimagining Blooms&lt;/h2&gt;
+&lt;p&gt;From my perspective, the solution isn&#39;t to change the system, but to finish what was started. So what I decided to do was to reimagine Bloom&#39;s as a system across three domains, each with equal weight. And I started to restructure Blooms.&lt;/p&gt;
+&lt;p&gt;I added the missing domains. I renamed psychomotor to operative to get consistency. Operative also covers the full range of performance and spatial awareness: a clinical procedure, a studio critique, a negotiation, a difficult meeting.&lt;/p&gt;
+&lt;p&gt;Now we had:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Cognitive&lt;/strong&gt;: thinking, knowing, reasoning&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Affective&lt;/strong&gt;: feeling, valuing, relating, and&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Operative&lt;/strong&gt;: doing, making, performing.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The original Affective and Psychomotor work never aligned with the Cognitive, because they had different levels and underlying logic. I also wanted to get rid of the pyramid and hierarchy - that was always problematic and caused plenty of unintended issues. So instead I developed six shared dimensions, with each dimension describing a quality of learning that is present in all three domains.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Perceptual&lt;/strong&gt;.  The learner can notice and take in what is in front of them.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Conceptual&lt;/strong&gt;. The learner can make sense of what they have noticed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Contextual&lt;/strong&gt;. The learner can connect what they know to real situations and experiences.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Practical&lt;/strong&gt;. The learner can put concepts into practice for themselves.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Critical&lt;/strong&gt;. The learner can judge quality and act to change and improve.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Original&lt;/strong&gt;. The learner can create something new from their practice and experience.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;There is now consistency - every domain makes the same journey.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://heartsoulmachine.com/images/ascilite-domains-dimensions.png&quot; alt=&quot;Domains and dimensions table&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;The next step in my process was developing a list of verbs. Again, I used the domains to structure them, but also recognised that there were verbs that were Shared across the domains for each dimension. Hence the 4th column. Once I had this, I had a tool to use, and it worked! It was a great way to review, design and develop learning outcomes.&lt;/p&gt;
+&lt;h2&gt;Testing the idea&lt;/h2&gt;
+&lt;p&gt;Now that I had the framework in place, I could test my assumption: whether the curriculum was weighted toward the cognitive domain. So I coded 142 course learning outcomes from third-year courses across ten disciplines at Adelaide University. I looked first at the verb, then at the outcome&#39;s content, to categorise the domain.&lt;/p&gt;
+&lt;p&gt;And the results seemed to correlate - 61 percent were cognitive. Twenty-three and a half percent operative. Just over 15 percent affective. That confirmed some of my expectations, but the headline wasn&#39;t the interesting part.&lt;/p&gt;
+&lt;p&gt;It was interesting to see how this played out across the disciplines. Industrial Design outcomes were weighted towards the Operative, and Law had the highest Affective share of any discipline. These disciplines have strong professional practice traditions, so they already write outcomes across all three domains without anyone telling them to.&lt;/p&gt;
+&lt;p&gt;Psychology sits at the other end: 92 percent cognitive at third year. That&#39;s not because psychology doesn&#39;t care about people. The program does a lot of that work in the earlier years, and third year goes deep into research methods and statistics. But that&#39;s exactly the point. You can only see it when you look across a whole program. Course by course, the affective learning disappears from view.&lt;/p&gt;
+&lt;p&gt;This is the limitation of this preliminary study – one coder, one institution, limited set of outcomes. The next stage is program-level mapping across more institutions, with better reliability and analysis. Come and talk to me if you&#39;re keen.&lt;/p&gt;
+&lt;h2&gt;Using the Framework&lt;/h2&gt;
+&lt;p&gt;The framework is ready to use as a diagnostic tool, and you can apply it to any learning outcome starting this week. And I challenge you to do it.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Read the outcome&lt;/li&gt;
+&lt;li&gt;Find the domain it&#39;s currently targeting.&lt;/li&gt;
+&lt;li&gt;Now ask which domain and dimension you &lt;em&gt;&lt;strong&gt;should&lt;/strong&gt;&lt;/em&gt; be targeting. What is the outcome actually asking for?&lt;/li&gt;
+&lt;li&gt;Use the framework to work out how you could change it for the better – to provide a better, more focused learning experience.&lt;/li&gt;
+&lt;li&gt;Adjust the domain and find the right dimension.&lt;/li&gt;
+&lt;li&gt;Utilise the vocabulary of the framework to make adjustments.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Let&#39;s now go back to our original vague learning outcome&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Demonstrate an understanding of effective leadership practice.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The real problem with it isn&#39;t that verb &amp;quot;understanding&amp;quot; is vague - it&#39;s that the outcome hides the curriculum intentions we need to make good design choices. What do we actually want these leaders to learn? To think differently about leadership? To care differently? Or to do something differently in the room?&lt;/p&gt;
+&lt;p&gt;So here is what the framework gives you:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;If the goal is thinking, the outcome could become: &lt;em&gt;Evaluate leadership approaches against the needs of a specific team and context.&lt;/em&gt; - and you could assess that with a case analysis.&lt;/li&gt;
+&lt;li&gt;If the goal is feeling: &lt;em&gt;Model integrity and respect consistently when leading through conflict.&lt;/em&gt; That needs evidence over time – peer feedback, reflection, observation.&lt;/li&gt;
+&lt;li&gt;If the goal is doing: &lt;em&gt;Lead a difficult team conversation, adapting your approach as it unfolds.&lt;/em&gt; That needs a live performance, a simulation, or an observed meeting.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;All three are valid, and all three sit at the same Critical dimension. They have the same depth but very different learning experiences, and require three very different assessments and teaching methods. But they all equally apply to that original learning outcome. Utilising Blooms 3D we can ask better questions, make better decisions and hence make better courses.&lt;/p&gt;
+&lt;h2&gt;Where to next?&lt;/h2&gt;
+&lt;p&gt;This is a viable, but not the final product. I feel pretty comfortable putting it out into the world, but it&#39;s not finished. There&#39;s the potential to collaborate on a larger study with more robust reliability and analysis. There is some work this opens up to map learning outcomes across the domains for a program or degree. And I think there is space to start to develop assessments that align to the domains, to help embed them into the curriculum.&lt;/p&gt;
+&lt;p&gt;We are all aware of how vague and often performative learning outcomes can be. But it doesn&#39;t have to be that way. This extended Blooms framework provides the words you were looking for. It offers a simple change: thinking differently and using language differently.&lt;/p&gt;
+&lt;p&gt;It&#39;s a deliberately small innovation. It doesn&#39;t need a new policy, a new platform or a new curriculum. It just needs us to ask better questions about what we want students to learn. Not just what students should know, but what they should feel, value and be able to do.&lt;/p&gt;
+</content>
+    
+    <category term="#Ascilite2026"/>
+    
+  </entry>
   <entry>
     <title>Moving Beyond the Cognitive</title>
     <link href="https://heartsoulmachine.com/blog/2026/11-25-moving-beyond-the-cognitive/"/>
