@@ -13,11 +13,11 @@ updatedDate:
 updateDescription:
 tags:
 location:
-  - "[[Brisbane]]"
+  - "Brisbane"
 coverImage:
 summary: A blog version of the presentation I gave at the Ascilite 2026 conference in Brisbane.
-commentId:
-url:
+commentId: '117720802083252299'
+url: https://heartsoulmachine.com/blog/2026/12-01-learning-in-3d-presentation/
 mastodonTags:
   - "#Ascilite2026"
 ---
