@@ -250,6 +250,20 @@ async function uploadImageToMastodon(bytes, contentType) {
   }
 
   const data = await uploadRes.json();
+
+  // /api/v2/media can return 202 (still processing). Mastodon rejects a
+  // status that attaches unfinished media with a 422, so wait for it.
+  if (uploadRes.status === 202 || !data.url) {
+    let ready = false;
+    for (let i = 0; i < 15 && !ready; i++) {
+      await new Promise((r) => setTimeout(r, 2000));
+      const check = await fetch(`${MASTODON_INSTANCE_URL}/api/v1/media/${data.id}`, {
+        headers: { Authorization: `Bearer ${MASTODON_TOKEN}` },
+      });
+      ready = check.status === 200;
+    }
+    if (!ready) throw new Error("media still processing after 30s");
+  }
   return data.id;
 }
 
