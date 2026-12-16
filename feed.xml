@@ -4,12 +4,49 @@
   <subtitle>Posts from the blog of Tim Klapdor.</subtitle>
   <link href="https://heartsoulmachine.com/feed.xml" rel="self"/>
   <link href="https://heartsoulmachine.com/"/>
-  <updated>2026-12-06T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <id>https://heartsoulmachine.com/</id>
   <author>
     <name>Tim Klapdor</name>
     <email>tim.klapdor@gmail.com</email>
   </author>
+  <entry>
+    <title> The AI Event Horizon</title>
+    <link href="https://heartsoulmachine.com/blog/2026/12-16-the-ai-event-horizon/"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <id>https://heartsoulmachine.com/blog/2026/12-16-the-ai-event-horizon/</id>
+    <media:content 
+        xmlns:media="http://search.yahoo.com/mrss/" 
+        url="https://heartsoulmachine.com/assets/social-previews/the-ai-event-horizon-preview.jpeg" 
+        medium="image" 
+        type="image/jpeg" />
+    <summary>AI has become a black hole that pulls every conversation, dollar and resource into itself. Have we gone beyond the event horizon?</summary>
+    <content xml:lang="en" type="html">&lt;p&gt;I&#39;ve noticed that I can&#39;t talk about almost anything these days without the conversation sliding into AI. I only saw it when I read &lt;a href=&quot;https://canion.me/posts/ai-is-coming-for-all-of-us-and-maybe-our-economy&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Andrew Canion&#39;s&lt;/a&gt; blog, where he quotes &lt;a href=&quot;https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Francesco Schwarz&lt;/a&gt; on the idea of AI as a black hole.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;You know how a black hole works, right? Past a certain point there’s nothing left to discuss. You’re going in. Doesn’t matter which direction you were heading, gravity wins.&lt;/p&gt;
+&lt;p&gt;That’s what AI basically is. Every meeting, every technical discussion, every coffee chat. You can start anywhere: accessibility, some weird Safari bug, how to name a prop. Give it five minutes and you’re talking about AI. Everything bends towards it.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Look at the news and you&#39;re usually one step from some AI angle on whatever happened. Schwarz made me realise we seem to be living inside an AI event horizon, where every topic gets pulled into the same discussion.&lt;/p&gt;
+&lt;h3&gt;It&#39;s Not About the Labour&lt;/h3&gt;
+&lt;p&gt;The original pitch (and fears) for AI were around labour automation. Companies would replace their workers, and instead pay the equivalent of those labour costs to the AI companies, and that would be their business model. I think that might be the old way of looking at it.&lt;/p&gt;
+&lt;p&gt;AI looks more like a global military-industrial complex, where one type of spending becomes the driver of an entire economy. AI dominates traditional and social media alongside the infrastructure spending. It&#39;s all about data centres, energy grids, and the exponential growth in power demand that&#39;s expected to follow. Good and bad, AI has captured not just our attention, but our investment dollars, our fears, prayers and dreams.&lt;/p&gt;
+&lt;p&gt;This is the same planet where we&#39;ve spent a decade warning about the danger of a two-degree rise in temperature. Now we&#39;re signing up to build an unprecedented number of gas turbines to burn more fossil fuels to power AI. What scares me now is less the loss of labour than how much AI consumes. It takes our attention, our resources and our effort, and every conversation ends up feeding it.&lt;/p&gt;
+&lt;h3&gt;Is it just a fad?&lt;/h3&gt;
+&lt;p&gt;It would be lovely to think this is a fad that fades. Our culture is good at manufacturing fads, and when they&#39;re here they seem all-consuming before they slowly dissipate. But this one has felt like a multi-year creeping experience. It started in 2023, it hasn&#39;t run out of steam, and we&#39;re only now seeing what it can do.&lt;/p&gt;
+&lt;p&gt;Can we put the genie back in the bottle? Look at the current global pandemic of hacking, where individuals can send out agents to do tasks a hacker once had to do by hand, and where cheap compute makes it easy to spin up more of them. I don&#39;t think that fades away. AI has already changed things, and it makes us ask what we value. Do we still value the act of creation in the same way? Can we still appreciate it? AI forces us to ask why we make things, how we make them, and what shape they take – the kinds of existential questions that fads don&#39;t tend to do.&lt;/p&gt;
+&lt;h3&gt;Built on Air&lt;/h3&gt;
+&lt;p&gt;The economics scare me more now than they used to. Valuations and predictions look untethered from reality, and built on promises rather than results. Tesla&#39;s stock price isn&#39;t based on selling cars – it&#39;s based on a future where we all drive Teslas. SpaceX has the same kind of valuation, detached from sales and expenditure. It promises a future that orbits Elon Musk rather than a nearby planet.&lt;/p&gt;
+&lt;p&gt;AI follows the pattern, where expenditure outweighs income. These companies spend more than they make, and they&#39;re building models that cost billions to maintain. I can understand a business going into debt and paying it off over time. It&#39;s harder to understand one that never earns enough to cover its own costs, and it&#39;s hard to see how that carries on indefinitely.&lt;/p&gt;
+&lt;h3&gt;Past the Event Horizon&lt;/h3&gt;
+&lt;p&gt;What I am worried now is if we are beyond the event horizon. Escaping a black hole is difficult enough, but once you pass that line, escape is impossible. Even light can&#39;t get out, so reality stops looking the way it should.&lt;/p&gt;
+&lt;p&gt;I wonder whether we&#39;re already there, in a space that&#39;s untethered from the world we actually inhabit. Maybe that&#39;s what the &amp;quot;artificial&amp;quot; in AI is about – its ability to take us beyond reality. Perhaps the only way back is to keep asking what reality can and should be.&lt;/p&gt;
+</content>
+    
+    <category term="@isellsoap@mastodon.social"/>
+    
+    <category term="@canion@social.lol"/>
+    
+  </entry>
   <entry>
     <title>November 2026</title>
     <link href="https://heartsoulmachine.com/blog/2026/12-06-november-2026/"/>
