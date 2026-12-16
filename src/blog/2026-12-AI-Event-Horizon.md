@@ -13,8 +13,8 @@ tags:
 location:
 coverImage:
 summary: AI has become a black hole that pulls every conversation, dollar and resource into itself. Have we gone beyond the event horizon?
-commentId:
-url:
+commentId: '117795865364757857'
+url: https://heartsoulmachine.com/blog/2026/12-16-the-ai-event-horizon/
 mastodonTags: 
   - '@isellsoap@mastodon.social'
   - '@canion@social.lol'
