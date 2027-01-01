@@ -14,7 +14,8 @@ tags:
 location:
 coverImage:
 summary: December wrapped up the year with Brisbane humidity, a run of loud gigs, a home server full of liberated audiobooks, a deposit on a new car, and films that are too long.
-commentId:
+commentId: '117884533092689161'
+url: https://heartsoulmachine.com/blog/2027/01-01-december-2026/
 ---
 ## The Vibe
 
@@ -37,7 +38,11 @@ I managed to also binge on a few live gigs – seeing [Puscifer](https://puscife
 Mum was in town to see Ms A's end of year musical theatre show. They had some fun together going off and shopping and we went over to Hahndorf for their Christmas markets before sitting down at the German pub for a good ol' plate of meat!
 
 Final event was finally putting a deposit down on a new car – a [CUPRA Tavascan](https://www.cupra.com/en-au/cars/tavascan). I left all the paperwork till the last minute so hopefully will pick it up in the new year before our big road trip for our post-Christmas family Christmas. 
+
 ## Photos
+
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/timklapdor/albums/72177720331753746" title="2026"><img src="https://live.staticflickr.com/65535/55737659581_f2e01660a9_b.jpg" width="1024" height="768" alt="2026"/></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
 
 ## Watched
  I got into [Clarksons Farm](https://m.imdb.com/title/tt10541088) as something a bit mindless but engaging. We binged [The Good Daughter](https://m.imdb.com/title/tt31842126/) over Christmas and Clare and I got into [Bookish](https://m.imdb.com/title/tt32066226/). 
